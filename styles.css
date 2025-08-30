@@ -1,0 +1,374 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fafafa;
+}
+
+/* Navigation */
+.navbar {
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 3px solid #2563eb;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+.nav-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #4b5563;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #2563eb;
+    background-color: #f1f5f9;
+}
+
+/* Main content */
+.main-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 90px 20px 40px;
+}
+
+/* Hero section */
+.hero {
+    text-align: center;
+    margin-bottom: 60px;
+    padding: 40px 0;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero h2 {
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto;
+    opacity: 0.95;
+    line-height: 1.7;
+}
+
+/* Sections */
+.section {
+    margin-bottom: 60px;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    border-left: 4px solid #2563eb;
+}
+
+.section h2 {
+    font-size: 2.2rem;
+    color: #1e293b;
+    margin-bottom: 30px;
+    font-weight: 700;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 15px;
+}
+
+.section h3 {
+    font-size: 1.6rem;
+    color: #334155;
+    margin: 30px 0 20px 0;
+    font-weight: 600;
+}
+
+.section h4 {
+    font-size: 1.3rem;
+    color: #475569;
+    margin: 25px 0 15px 0;
+    font-weight: 600;
+}
+
+.section p {
+    margin-bottom: 20px;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #4b5563;
+}
+
+.section ul, .section ol {
+    margin: 20px 0;
+    padding-left: 30px;
+}
+
+.section li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+    color: #4b5563;
+}
+
+/* Tables */
+.component-table, .evaluation-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 0;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.component-table th, .evaluation-table th {
+    background: #2563eb;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.component-table td, .evaluation-table td {
+    padding: 15px;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: top;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.component-table tr:nth-child(even), .evaluation-table tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.component-table tr:hover, .evaluation-table tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* Code blocks */
+.code-block {
+    position: relative;
+    margin: 25px 0;
+    background: #1e293b;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.code-block pre {
+    margin: 0;
+    padding: 20px;
+    overflow-x: auto;
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.code-block code {
+    color: #e2e8f0;
+    background: none;
+}
+
+.copy-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.copy-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+.copy-btn:active {
+    transform: translateY(0);
+}
+
+.copy-btn.copied {
+    background: #059669;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: #1e293b;
+    color: #94a3b8;
+    margin-top: 60px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 20px;
+    }
+    
+    .nav-menu {
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 15px;
+        justify-content: center;
+    }
+    
+    .nav-menu a {
+        font-size: 0.9rem;
+        padding: 6px 10px;
+    }
+    
+    .main-content {
+        padding-top: 140px;
+    }
+    
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    
+    .hero h2 {
+        font-size: 1.2rem;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+        padding: 0 20px;
+    }
+    
+    .section {
+        padding: 25px;
+        margin-bottom: 40px;
+    }
+    
+    .section h2 {
+        font-size: 1.8rem;
+    }
+    
+    .section h3 {
+        font-size: 1.4rem;
+    }
+    
+    .section h4 {
+        font-size: 1.2rem;
+    }
+    
+    .component-table, .evaluation-table {
+        font-size: 0.8rem;
+    }
+    
+    .component-table th, .evaluation-table th,
+    .component-table td, .evaluation-table td {
+        padding: 10px 8px;
+    }
+    
+    .code-block pre {
+        padding: 15px;
+        font-size: 0.8rem;
+    }
+    
+    .copy-btn {
+        font-size: 0.7rem;
+        padding: 6px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-menu {
+        gap: 10px;
+    }
+    
+    .nav-menu a {
+        font-size: 0.8rem;
+        padding: 5px 8px;
+    }
+    
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .hero h2 {
+        font-size: 1rem;
+    }
+    
+    .section {
+        padding: 20px;
+    }
+    
+    .component-table, .evaluation-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Highlight target sections */
+section:target {
+    animation: highlight 2s ease-in-out;
+}
+
+@keyframes highlight {
+    0% { background-color: #dbeafe; }
+    100% { background-color: white; }
+}
+
+/* Strong text styling */
+strong {
+    color: #1e293b;
+    font-weight: 600;
+}
+
